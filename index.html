@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hasnain Khan-Web Developer Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm" id="home">
+<div class="mx-auto flex max-w-5xl items-center justify-between whitespace-nowrap border-b border-gray-200/50 dark:border-gray-700/50 px-6 py-4">
+<a class="flex items-center gap-3 text-gray-900 dark:text-white" href="#home">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Hasnain Khan</h2>
+</a>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#about">About</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#skills">Skills</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#projects">Projects</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#contact">Contact</a>
+</nav>
+<a class="hidden md:inline-flex" href="#contact">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors hover:bg-primary/90">
+<span class="truncate">Get In Touch</span>
+</button>
+</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="mx-auto flex w-full max-w-5xl flex-1 flex-col px-6 py-10 md:py-16">
+<!-- Hero Section -->
+<section class="flex flex-col-reverse items-center gap-10 py-12 md:flex-row md:gap-12 md:py-20">
+<div class="flex flex-col gap-6 text-center md:text-left">
+<div class="flex flex-col gap-2">
+<h1 class="text-4xl font-black leading-tight tracking-tighter text-gray-900 dark:text-white md:text-5xl">Hasnain khan - Full-Stack Web Developer</h1>
+<h2 class="text-base font-normal leading-normal text-gray-600 dark:text-gray-300 md:text-lg">I build modern, responsive, and user-friendly web applications. Let's create something amazing together.</h2>
+</div>
+<div class="flex flex-wrap justify-center gap-4 md:justify-start">
+<a href="#projects">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] transition-colors hover:bg-primary/90">
+<span class="truncate">View My Work</span>
+</button>
+</a>
+<a href="#contact">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-gray-200 text-gray-800 dark:bg-gray-800 dark:text-white text-base font-bold leading-normal tracking-[0.015em] transition-colors hover:bg-gray-300 dark:hover:bg-gray-700">
+<span class="truncate">Contact Me</span>
+</button>
+</a>
+</div>
+</div>
+<div class="w-48 flex-shrink-0 md:w-64">
+<div class="aspect-square w-full rounded-full bg-center bg-no-repeat bg-cover" data-alt="Professional headshot of John Doe, a web developer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFbk5yruthjNcOq2-5ETvRf9I_zsYEFqYYD4iv1nyz59EBfeLXK1SxBvtCKvIJ-KkNgvay_MGp-GKRZ5yM7EmqYvwMf55VnXZPh-Vdpc17QBaOsNER1vh_NcrBFoeCHrNNcOxzfhZQi7o8Uu0EJBq5Dgskt-phguSHHnaFVFDG23JcuwSXsABXBqBEMiO_oflt1MscSxNcC_NIBexNiu7eE_vzcmdvr2bUserN9FmEOj0dNt-do8ztY-1--I9XdeM3VJVLE7PU6fp-");'></div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-16" id="about">
+<h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">About Me</h2>
+<div class="mt-4 h-1 w-16 bg-primary"></div>
+<p class="text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300 pt-6">A passionate and detail-oriented web developer with experience in building robust and scalable web applications. I thrive on solving complex problems and am dedicated to writing clean, efficient, and maintainable code. My journey in tech is driven by a constant desire to learn and adapt to new technologies.</p>
+</section>
+<!-- Skills Section -->
+<section class="py-16" id="skills">
+<h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">My Skills</h2>
+<div class="mt-4 h-1 w-16 bg-primary"></div>
+<div class="grid grid-cols-2 gap-8 pt-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="HTML5 logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvzovDFqn5AdhIrTmBcg8CF_5koUxU5IfprPzzymPs5m1veiIsUlREvfQryaZhf1PjHbWpKkrhkMycok-owhwYh6T_SlNcWC714Xy6_9rU1QgHcKjiolvLPkvJRNBfsPiipik8hPtnvoxMiv5rdqe4hvv_YpQiPPcudvY7e8VpsNnHxBn7-t0FIwmHmTc25KrWzLgjoy5U1jncE8cRGknL1nhGsMipZ2CuyHO5ZmiAVPFHWi34QWv4ThGkRChRYhoA8hFH1i_g3Oo6"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">HTML5</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="CSS3 logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa-hyfG9wFDujl1PvN8x6R2DZnwtph8fg251Hp9R6-UztdDB9aM3vSmc_VXL66o90TzxF61yEWwRyW_KEw-HUcz1_tqG-7j0Ii1lK5MSWCGZDgN-Vd8THUQ7Mh5Ju2BVNoIBNuGvfMlkR-Zt-XQAuttl7_cD40fUzBFD_ayI5twNQymCzU_IdSPU395GT-Qn_RBmNaRf4-O15OiMT5nQkLYeyqbNIuyLvQH6Rqv8eektvXezRX3V9OHvahlxNOyP4OPJC9zUUyrn6x"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">CSS3</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="JavaScript logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuColVJzQxfPAihnS_PxNCSiRhJXkHLqs_2oXal6KPMU7BXTJA4SM-OOMZskBP3Ivqyu9sc6YUfv48T-AihwK52FfSlvdleDJ6rOWOVkeWAMdSAuimWPlYI-Y1jHXerMrG9Q4watEOvzBWMdtzdCglgcCOsFRutt70qDw1E0TOqt0BPmqIhYmER7TGb9WT1BwZCEl9VQk21LOyzb9GuWX3B8tFDg3AyhSPnXz1paNgrzNplr1-GyW3pj78bNSn0kCyonDIrF-NGoTOQK"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">JavaScript</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="React logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIBA6LEeehzEs5CQ13kWzSDdX521RbANmb0qZZg51PXtg55qYsK0d7Po5dRd1FX1egbtZUg3DhSm5uqbEs7QpSyWBZUBr27BodH4HRyrBbNnaTMKUc31ro_6e9-wW97lyw4OJCSLxzzm-ByO4BByOLv1JimZR_ZtaNB6YXI2QdA7NI3AG6tksMEAhCt6IVKmKE1n6aHBDTnUpeU1SNvHMA6O-O3uDgzt8gL4R6xq6l81mRsrktccdLddM3Odoyz4BI_Hv5qkY134rr"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">React</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="Node.js logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjRiceAVFpRU4JWEKbuK66W2f5Gm1POnDkPw7Mn0VTj_lJHs3KuHyfR-XE3ydVSvqRoiFqrRDpR8JxBBzXI_hMUu5KR3AxXgQ7FrVbSVIaMoDCG0Tnalrm9MtL_oSwk_1sOlbS3tvJdkzjMt7uWuudLId1WG1ywUjl0PP1GUzIUwAw2IBlXoFR4f_R_rLrUCLOvUKtKU7-krUpT47TNd4xDEdeseJ9ArsxTPFD18Zmz-9g7pEMiAlu2Q_pUeGyo5nmff6gbnFnz9T2"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">Node.js</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="Tailwind CSS logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH-bZUmc24azdJAvRWAxNQrerPpAfveyoJk33yeZPvWro1goic07Q2TyL3A2Juu4TC6eNV03S96FlrDQQ3YTGMPgAR0dd4GAcKfhdq6WWy_kkS4kczuQBUSJyrzfX81sA-QvMphkhyAhHzTPU2cMzwC3KOteK0DzcoV9zG0y5GYNT_MygjHUiV-5F_fYfB3YcMxihZ8wxq7ZaWuX5ElLSfasYfupj1mEfTfnC59r_WLMB6CQfi3nyJITRGDs-pq4X4QYpxo9_xgpaq"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">Tailwind CSS</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="MongoDB logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnHYYdKICPPBhyrptOL3hLtukJkFkMvGnsjDCRGItAcz3dsbpppAY2mpEfnG4-drkOzzaFXWmTCE23A_c5lMjvE8G1vs5YXUMhB335OCJ6xGTmN6pT66rEqzTU7MNUhh7gFqZtPeJpBuMonMHXN5RzwcJxhQdC6wH9Y67q8A0-rpwIAt4iKGcLijarxKshZ7TYKklvbis6APDOpNjpNaXMnXtduZrRH_J4BmCF319mgM8dgE3k_uoVv0YTTtCEhusoe0-rBnqc6jlc"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">MongoDB</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="Git logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxXoV3kxJ007HrkgOOzgUBKZXoxXQ0QiIHiqYdTM5jjBpbVOXPOakpECQrtFrG0ZWfDm7SR0j25qDq241KcdGtQMQCqEIzRX6YeEvdkVHmM6glCET9GA1KiBoKHT3fGcHWZnhR84xj9z3630x0vxgDABulOiyHCSGDGozftegrDoF_4HDTsdVBqCrjhaVpWTgnoRQ5VhK7YyccboZkRb4wubLkk09wo0N_AAKvbYxgLpSsunxqDwJMxTkqpql0LkwMvLulkMYVxqWY"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">Git</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="Figma logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8aTjIwz41pjPKNDh0-iZaFOCYBRxqnuzcVeNY9svchQu4cheCBQsNco6C12woCJRN_cVKNKoyNAFgXiUrqsQudD4BDnuFgKa6mJbxc_s52ARPjfKFxUQxN0T4b2hF-6YRRjXspC2w2zWijz9-yRSIcKIemie6c3OI8clQriItO3fsYv6Eb6AdA2rmgBJOeHz94O6j4wnQ_b8fBX6vxabQkjf0p_TSoTFvQyzZUXz9GPcDkthlfSo2x_UPxZlEfK87VR5jKlwFJXFv"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">Figma</span>
+</div>
+<div class="flex flex-col items-center gap-3 rounded-lg bg-gray-100 p-6 dark:bg-gray-800/50">
+<img alt="Docker logo" class="h-12 w-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYJGk7yvcf7M2YynZAqKde3oX15KcgliRavyMa5VqCrGef3are9P9Oy7-RHR6Oq8PJRMWyKIj-iYWXyCxmLQlpZhAd2y-UUBNlmKpxL2UfnL2qz9QmKKS9_JRBY4L9WfraSkI8Z9QBK_kmhYng0t3e29K5DrGjHnbipvZ031V7GGM0CMGZOYJ6LjIYMx153iDwnJlMMKMyeAYth9Qnjs56WUFtY_UAvVu3FcCQiUoqU_Z5nS88YiIi_su0UwULGnAPcUb8GksSRJaE"/>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">Docker</span>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-16" id="projects">
+<h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">Projects</h2>
+<div class="mt-4 h-1 w-16 bg-primary"></div>
+<div class="grid grid-cols-1 gap-8 pt-8 md:grid-cols-2 lg:grid-cols-3">
+<!-- Project Card 1 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-gray-200/80 bg-white dark:border-gray-700/60 dark:bg-gray-800/50">
+<div class="aspect-video w-full bg-cover bg-center" data-alt="Screenshot of a project management dashboard" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCY0e_zU0LsEJd5iW6qF_Jzi1vqPTQWCU2Na9G0qNX4Bss_t1-LDx2ExWzJgy0oGylZeqJHdZJ8_cIYS-tMge5OkkLKmXacKP4pBTn3ZkTSTP3zv-SXn2JhMtCaAtpeJuAbUW4i6Eh783d0lIAeloYVMVZXOjhon8ruYo39dETcW4T8FIW1Oj2HGR5OZHWvF_dqfGxrw0ZouuAGy0RDrMnm2EIf1KEmpjCtMB-fWKkQtX5XuRArkOzYr0eABU9qyS3fZmDbFfxZhNyn');"></div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Project One</h3>
+<p class="mt-2 flex-1 text-sm text-gray-600 dark:text-gray-300">A web application for team collaboration and project management, built with React and Node.js.</p>
+<div class="mt-6 flex items-center gap-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Live Demo</a>
+<a class="text-sm font-medium text-primary hover:underline" href="#">Source Code</a>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-gray-200/80 bg-white dark:border-gray-700/60 dark:bg-gray-800/50">
+<div class="aspect-video w-full bg-cover bg-center" data-alt="Screenshot of an e-commerce storefront" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEQyBXPDKGmhxux6ryvvJGc4qRDj0Z60eOXxtTj41U4cELp7EQgTDvwXbIiLMUVEhM0HAOJsdGeh5VfJBysbVzw9r41cXpOvYhPR9QTrtrJwjOds7Z0w0KUZEPCk36INvJc8ngXNmM4c6g7TDXQ-wY3EZxDoiNZtW5YB3EpMpvLZBHP7kljKU675h2cht9W0zCwZgyrrO8ec2qi0TTxcwL7-mjRPZxzGoikID0Q7z95ndyVDTMPj4tyQXeXivsMhVBojVshfBtDayW');"></div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Project Two</h3>
+<p class="mt-2 flex-1 text-sm text-gray-600 dark:text-gray-300">An e-commerce platform with features like product listing, cart, and a secure checkout process.</p>
+<div class="mt-6 flex items-center gap-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Live Demo</a>
+<a class="text-sm font-medium text-primary hover:underline" href="#">Source Code</a>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-gray-200/80 bg-white dark:border-gray-700/60 dark:bg-gray-800/50">
+<div class="aspect-video w-full bg-cover bg-center" data-alt="Screenshot of a personal blog website" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpC6J_pSAl9OdgayNOKgcLqJDQy1YlfoLCSzaHQt0qA4QQryW8Pk8b_bPzdV7YRHx35mLpG0sf6dHovK-snbGDZHFPJCgOL1EsLJzdx_BbgtSniZ5FlT1Bue3yerSJVfDomUKlZ9U8G12Um_qsMf36SUKOMevfrdZOs6G4DbR8RVbZk3pcSN7NNbP2kS_92dKboirVJX8_G0kKgZY8v7DKVJtejtp0dnuQpbnKgRE4Gs6PMLIzRzrEZHmktWE3HsYESFItKB-OMc0y');"></div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Project Three</h3>
+<p class="mt-2 flex-1 text-sm text-gray-600 dark:text-gray-300">A personal blog built using a static site generator, focusing on performance and SEO.</p>
+<div class="mt-6 flex items-center gap-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Live Demo</a>
+<a class="text-sm font-medium text-primary hover:underline" href="#">Source Code</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-16" id="contact">
+<div class="rounded-xl bg-gray-100 p-8 text-center dark:bg-gray-800/50 md:p-12">
+<h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white md:text-3xl">Get In Touch</h2>
+<p class="mx-auto mt-4 max-w-2xl text-base text-gray-600 dark:text-gray-300">I'm currently open to new opportunities and collaborations. Feel free to reach out if you have a project in mind or just want to connect!</p>
+<div class="mt-8 flex flex-col items-center justify-center gap-6 sm:flex-row">
+<a class="flex items-center gap-3 text-lg font-medium text-gray-800 hover:text-primary dark:text-gray-200 dark:hover:text-primary" href="mailto:Hasnainkhan@example.com">
+<span class="material-symbols-outlined">mail</span>
+<span>Hasnainkhan@example.com</span>
+</a>
+<div class="flex items-center gap-4">
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.286 2.866 7.92 6.738 9.168.49.09.668-.214.668-.474 0-.234-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.446-1.13-1.09-1.43-1.09-1.43-.892-.61.067-.059.067-.059 1 .071 1.524 1.026 1.524 1.026.89 1.524 2.33 1.084 2.9.829.091-.645.348-1.084.636-1.334-2.213-.252-4.54-1.107-4.54-4.924 0-1.088.388-1.978 1.027-2.674-.103-.252-.445-1.265.098-2.636 0 0 .837-.268 2.742 1.022A9.615 9.615 0 0112 6.81c.85.004 1.705.114 2.504.336 1.905-1.29 2.742-1.022 2.742-1.022.543 1.371.201 2.384.098 2.636.64.696 1.027 1.586 1.027 2.674 0 3.828-2.33 4.672-4.553 4.916.358.308.678.92.678 1.852 0 1.334-.012 2.41-.012 2.736 0 .262.176.57.676.474C19.137 19.92 22 16.285 22 12c0-5.523-4.477-10-10-10z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+<path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-gray-200/50 dark:border-gray-700/50">
+<div class="mx-auto flex max-w-5xl items-center justify-center px-6 py-4">
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2025 Hasnain Khan. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>
